@@ -1,0 +1,6 @@
+{
+  "name": "Emergency Ambulance Simulator 3D",
+  "description": "Drive a realistic 3D ambulance through a vibrant Indian city, rescue injured patients on foot with a stretcher, load them through animated rear doors, and deliver them safely to the hospital emergency bay across 20 missions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
